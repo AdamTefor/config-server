@@ -1,0 +1,22 @@
+{
+  "version": "1.0",
+  "records": [
+    {
+      "filePath": "C:/Users/USER/Desktop/config-server/src/main/java/ma/emsi/configserver/ConfigServerApplication.java",
+      "timestamp": 1766676372412,
+      "startOffset": 151,
+      "endOffset": 419,
+      "codeContent": "import org.springframework.cloud.config.server.EnableConfigServer;\n\n@EnableConfigServer\n@SpringBootApplication\npublic class ConfigServerApplication {\n    public static void main(String[] args) {\n        SpringApplication.run(ConfigServerApplication.class, args);\n    }",
+      "aiProbability": 90,
+      "aiTool": "AI Assistant",
+      "detectionMethod": "REALTIME_SPEED_ANALYSIS",
+      "lineCount": 8
+    }
+  ],
+  "toolStats": {
+    "AI Assistant": {
+      "usageCount": 1,
+      "totalLines": 8
+    }
+  }
+}
